@@ -15,3 +15,7 @@ Alternative implementations
 
 ## Test of hall effect sensor
 * https://electropeak.com/learn/interfacing-ss49e-linear-hall-effect-sensor-module-with-arduino/
+<br>
+
+## Soldering tips
+* Brass inserts (10 degree higher than printing): https://www.cnckitchen.com/blog/tipps-amp-tricks-fr-gewindeeinstze-im-3d-druck-3awey
