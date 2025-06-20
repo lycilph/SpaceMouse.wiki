@@ -7,6 +7,11 @@
 
 Alternative implementations
 * https://github.com/AndunHH/spacemouse
+<br>
 
-## Information about setting up the arduino ide for the pro micro (5v version)
+## Setting up the arduino ide for the pro micro (5v version)
 * https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/all
+<br>
+
+## Test of hall effect sensor
+* https://electropeak.com/learn/interfacing-ss49e-linear-hall-effect-sensor-module-with-arduino/
