@@ -7,6 +7,7 @@ This is the repository for my space mouse project based on this:
 
 Alternative implementations
 * https://github.com/AndunHH/spacemouse
+* https://www.printables.com/model/974592-ergonomouse-6dof-controller-knob-joystick-with-whe
 <br>
 
 ## Setting up the arduino ide for the pro micro (5v version)
