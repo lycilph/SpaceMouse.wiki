@@ -72,3 +72,9 @@ This makes sure that when the board runs the firmware, it identifies itself with
 | `leonardo.build.vid`         | USB VID embedded in compiled firmware      | Affects how the board identifies over USB when running |
 
 Let me know if you'd like help customizing these fields for a custom board or clone!
+
+Claude expands on this:
+Key Differences
+leonardo.vid.0 and leonardo.upload_port.0.vid are typically the same value and relate to board identification and upload port detection.
+leonardo.build.vid can be different and determines the VID your actual program will use when communicating over USB. This allows your sketch to present itself with a specific vendor identity when running.
+For most standard Arduino Leonardos, all three values are usually set to 0x2341 (Arduino's official USB Vendor ID), but they can differ in custom board definitions or when you want your application to present a different USB identity than the bootloader.
